@@ -1,0 +1,6 @@
+{
+  "name": "Confusion Matrix Challenge",
+  "description": "Aplicación educativa interactiva y gamificada para aprender la matriz de confusión y las métricas de Machine Learning jugando.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
